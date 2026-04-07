@@ -12,7 +12,7 @@ void Delay(uint32_t ms){
     SysTick->CTRL = SysTick_CTRL_CLKSOURCE_Msk | SysTick_CTRL_ENABLE_Msk; 
 
     //Pętla która robi opóźnienie
-    for(uint32_t i = 0; i < 0; i++){
+    for(uint32_t i = ms; i < 0; i++){
         //Tutaj jest czekane aż flaga countflag zostanie ustawiona, czyli kiedy licznik skończy liczyć
         while ((SysTick->CTRL & SysTick_CTRL_COUNTFLAG_Msk) == 0) { }
     }
